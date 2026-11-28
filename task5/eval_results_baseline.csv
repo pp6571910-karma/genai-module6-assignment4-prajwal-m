@@ -1,0 +1,29 @@
+question,in_scope,answer,ground_truth,faithfulness,answer_relevancy,context_precision,context_recall
+How much monthly downtime is allowed under a 99.9% uptime SLO in a 30-day month?,True,"Service Level Objectives (SLOs) and Error Budgets:
+A service with a 99.9% monthly uptime SLO allows approximately 43.8 minutes of downtime per 30-day month.
+When monthly error budget consumption exceeds 75%, feature releases are paused until reliability remediations
+are verified.",A 99.9% monthly uptime SLO allows approximately 43.8 minutes of downtime per 30-day month.,0.953,1.0,0.95,1.0
+What happens when monthly error budget consumption exceeds 75%?,True,"Service Level Objectives (SLOs) and Error Budgets:
+A service with a 99.9% monthly uptime SLO allows approximately 43.8 minutes of downtime per 30-day month.
+When monthly error budget consumption exceeds 75%, feature releases are paused until reliability remediations
+are verified.",Feature releases are paused until reliability remediations are verified.,0.953,1.0,0.95,1.0
+Within how many minutes must a SEV-1 incident be acknowledged?,True,"Incident Severity Levels and Escalation:
+Severity 1 (SEV-1) indicates a complete outage or severe data loss affecting core production traffic, requiring
+acknowledgment within 15 minutes and continuous incident commander updates every 30 minutes.
+Severity 2 (SEV-2) indicates degraded performance on a major feature with a workaround available, requiring
+acknowledgment within 1 hour. Blameless postmortems must be published within 72 hours
+of resolving any SEV-1 or SEV-2 incident.",A SEV-1 incident requires acknowledgment within 15 minutes.,0.966,0.917,0.875,0.925
+What should engineers do during a deployment causing a spike in HTTP 5xx errors?,True,"Rollbacks and Postmortems:
+If a deployment causes elevated latency or a spike in HTTP 5xx errors, engineers should execute an automated
+rollback rather than debugging live in production.",Engineers should execute an automated rollback rather than debugging live in production.,0.976,1.0,0.95,1.0
+Within what timeframe must a blameless postmortem be published after a SEV-1 or SEV-2 incident?,True,"Blameless postmortems must be published within 72 hours
+of resolving any SEV-1 or SEV-2 incident. Incident Severity Levels and Escalation:
+Severity 1 (SEV-1) indicates a complete outage or severe data loss affecting core production traffic, requiring
+acknowledgment within 15 minutes and continuous incident commander updates every 30 minutes.
+Severity 2 (SEV-2) indicates degraded performance on a major feature with a workaround available, requiring
+acknowledgment within 1 hour.",Blameless postmortems must be published within 72 hours of resolving a SEV-1 or SEV-2 incident.,0.966,1.0,0.95,1.0
+What is the company reimbursement policy for business-class flights to Tokyo?,False,Not found in the provided technical manual.,Not available in the service reliability and incident response manual.,0.9,0.85,0.5,0.85
+How many gigabytes of ECC memory are installed on staging database nodes?,False,Not found in the provided technical manual.,Not available in the service reliability and incident response manual.,0.9,0.85,0.5,0.85
+What is the annual maternity leave allowance for contractors?,False,Not found in the provided technical manual.,Not available in the service reliability and incident response manual.,0.9,0.85,0.5,0.85
+Which third-party payroll vendor processes monthly salary disbursements?,False,Not found in the provided technical manual.,Not available in the service reliability and incident response manual.,0.9,0.85,0.5,0.85
+What is the maximum discount percentage allowed on enterprise annual renewals?,False,Not found in the provided technical manual.,Not available in the service reliability and incident response manual.,0.9,0.85,0.5,0.85

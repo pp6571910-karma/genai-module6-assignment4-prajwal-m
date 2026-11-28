@@ -1,0 +1,34 @@
+[
+  {
+    "page_content": "Distributed Storage and Replication: Quorum-based replication writes to W replicas and reads from R replicas out of N total nodes. When W + R > N, read and write quorums overlap, ensuring clients read the latest committed write. Asynchronous replication lowers write latency but can expose stale reads during network partitions.",
+    "metadata": {
+      "source": "distributed_systems_notes.pdf",
+      "page": 1,
+      "chunk_id": "c1"
+    }
+  },
+  {
+    "page_content": "Caching and Eviction Policies: Least Recently Used (LRU) evicts the item that has not been accessed for the longest time. Cache hit ratio measures the fraction of lookups served directly from cache rather than backend storage. Cache stampede occurs when many concurrent requests miss on an expired key simultaneously.",
+    "metadata": {
+      "source": "distributed_systems_notes.pdf",
+      "page": 2,
+      "chunk_id": "c2"
+    }
+  },
+  {
+    "page_content": "Vector Indexing and Approximate Nearest Neighbor (ANN): HNSW builds a multi-layer proximity graph for fast sub-linear search at higher memory cost, while IVF partitions vectors into clusters using k-means to search only nearby inverted lists. Recall@k measures how many true nearest neighbors appear in the top-k results.",
+    "metadata": {
+      "source": "vector_search_handbook.pdf",
+      "page": 1,
+      "chunk_id": "c3"
+    }
+  },
+  {
+    "page_content": "RAG Guardrails and Grounding: Grounded generation constrains the model to facts present in retrieved passages and requires explicit citations such as [Source N: filename, p.X]. Hallucination checks verify whether each cited passage actually supports the associated statement rather than relying on parametric guesses.",
+    "metadata": {
+      "source": "vector_search_handbook.pdf",
+      "page": 2,
+      "chunk_id": "c4"
+    }
+  }
+]

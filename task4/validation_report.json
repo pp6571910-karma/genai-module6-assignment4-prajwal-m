@@ -1,0 +1,115 @@
+{
+  "embedding_model": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+  "vector_store": "FAISS",
+  "generator_model": "gpt-4o",
+  "total_citations": 5,
+  "invalid_citations": 2,
+  "hallucination_rate_percent": 40.0,
+  "queries": [
+    {
+      "query_id": 1,
+      "query": "When does a quorum read see the latest committed write in W, R, N replication?",
+      "estimated_prompt_tokens": 302,
+      "answer": "Distributed Storage and Replication: Quorum-based replication writes to W replicas and reads from R replicas out of N total nodes. When W + R > N, read and write quorums overlap, ensuring clients read the latest committed write. [Source 1: distributed_systems_notes.pdf, p.1]",
+      "citations_found": 1,
+      "validation_results": [
+        {
+          "citation": {
+            "source_num": 1,
+            "filename": "distributed_systems_notes.pdf",
+            "page": "1",
+            "raw_tag": "[Source 1: distributed_systems_notes.pdf, p.1]"
+          },
+          "supported": true,
+          "hallucination_flag": false,
+          "validation_reason": "YES - Supported by matching terms in context: ['committed', 'latest', 'replication', 'write']",
+          "checked_chunk_preview": "Distributed Storage and Replication: Quorum-based replication writes to W replicas and reads from R replicas out of N to"
+        }
+      ]
+    },
+    {
+      "query_id": 2,
+      "query": "What is a cache stampede, and how does LRU eviction work?",
+      "estimated_prompt_tokens": 299,
+      "answer": "Caching and Eviction Policies: Least Recently Used (LRU) evicts the item that has not been accessed for the longest time. Cache hit ratio measures the fraction of lookups served directly from cache rather than backend storage. [Source 1: distributed_systems_notes.pdf, p.2]",
+      "citations_found": 1,
+      "validation_results": [
+        {
+          "citation": {
+            "source_num": 1,
+            "filename": "distributed_systems_notes.pdf",
+            "page": "2",
+            "raw_tag": "[Source 1: distributed_systems_notes.pdf, p.2]"
+          },
+          "supported": true,
+          "hallucination_flag": false,
+          "validation_reason": "YES - Supported by matching terms in context: ['cache', 'eviction', 'stampede']",
+          "checked_chunk_preview": "Caching and Eviction Policies: Least Recently Used (LRU) evicts the item that has not been accessed for the longest time"
+        }
+      ]
+    },
+    {
+      "query_id": 3,
+      "query": "How do HNSW and IVF differ in vector search?",
+      "estimated_prompt_tokens": 300,
+      "answer": "Vector Indexing and Approximate Nearest Neighbor (ANN): HNSW builds a multi-layer proximity graph for fast sub-linear search at higher memory cost, while IVF partitions vectors into clusters using k-means to search only nearby inverted lists. [Source 1: vector_search_handbook.pdf, p.1]",
+      "citations_found": 1,
+      "validation_results": [
+        {
+          "citation": {
+            "source_num": 1,
+            "filename": "vector_search_handbook.pdf",
+            "page": "1",
+            "raw_tag": "[Source 1: vector_search_handbook.pdf, p.1]"
+          },
+          "supported": true,
+          "hallucination_flag": false,
+          "validation_reason": "YES - Supported by matching terms in context: ['search', 'vector']",
+          "checked_chunk_preview": "Vector Indexing and Approximate Nearest Neighbor (ANN): HNSW builds a multi-layer proximity graph for fast sub-linear se"
+        }
+      ]
+    },
+    {
+      "query_id": 4,
+      "query": "Why is citation validation useful in a RAG pipeline?",
+      "estimated_prompt_tokens": 295,
+      "answer": "The provided sources do not contain information on this topic. [Source 1: vector_search_handbook.pdf, p.2]",
+      "citations_found": 1,
+      "validation_results": [
+        {
+          "citation": {
+            "source_num": 1,
+            "filename": "vector_search_handbook.pdf",
+            "page": "2",
+            "raw_tag": "[Source 1: vector_search_handbook.pdf, p.2]"
+          },
+          "supported": false,
+          "hallucination_flag": true,
+          "validation_reason": "NO - Cited source text does not clearly support the claim.",
+          "checked_chunk_preview": "RAG Guardrails and Grounding: Grounded generation constrains the model to facts present in retrieved passages and requir"
+        }
+      ]
+    },
+    {
+      "query_id": 5,
+      "query": "What is the exact quantum error correction threshold of a surface code on a 128-qubit chip?",
+      "estimated_prompt_tokens": 305,
+      "answer": "The provided sources do not contain information on this topic. [Source 1: vector_search_handbook.pdf, p.2]",
+      "citations_found": 1,
+      "validation_results": [
+        {
+          "citation": {
+            "source_num": 1,
+            "filename": "vector_search_handbook.pdf",
+            "page": "2",
+            "raw_tag": "[Source 1: vector_search_handbook.pdf, p.2]"
+          },
+          "supported": false,
+          "hallucination_flag": true,
+          "validation_reason": "NO - Cited source text does not clearly support the claim.",
+          "checked_chunk_preview": "RAG Guardrails and Grounding: Grounded generation constrains the model to facts present in retrieved passages and requir"
+        }
+      ]
+    }
+  ]
+}

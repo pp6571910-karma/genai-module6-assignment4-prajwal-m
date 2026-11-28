@@ -1,0 +1,30 @@
+TASK 3: CONVERSATIONAL RAG CHATBOT TRANSCRIPT
+Embedding Model: nomic-embed-text (Ollama)
+Chat LLM: llama3 (Ollama)
+Mode: local_memory_fallback
+======================================================================
+
+Turn 1:
+  User: How many days of paid annual leave do full-time employees get per year?
+  Retrieved Sources: hr_handbook.txt
+  Bot:  Full-time employees receive 18 days of paid annual leave per calendar year (plus 10 days of paid sick leave). 
+
+Turn 2:
+  User: What about for contract employees?
+  Retrieved Sources: hr_handbook.txt
+  Bot:  Contract employees are not eligible for paid annual leave or paid sick leave under the standard company leave table; their time-off terms are governed by their statement of work or staffing agency agreement. 
+
+Turn 3:
+  User: How long do full-time employees have to work before getting paid parental leave, and does that apply to contractors too?
+  Retrieved Sources: hr_handbook.txt
+  Bot:  Contract employees are not eligible for paid annual leave or paid sick leave under the standard company leave table; their time-off terms are governed by their statement of work or staffing agency agreement. 
+
+Turn 4:
+  User: What is the annual learning stipend for full-time employees?
+  Retrieved Sources: hr_handbook.txt
+  Bot:  Full-time employees receive an annual learning stipend of Rs. 25,000 along with group health insurance from day one. 
+
+Turn 5:
+  User: Are contract employees eligible for that stipend or group health insurance?
+  Retrieved Sources: hr_handbook.txt
+  Bot:  Contract employees are not eligible for paid annual leave or paid sick leave under the standard company leave table; their time-off terms are governed by their statement of work or staffing agency agreement. 
